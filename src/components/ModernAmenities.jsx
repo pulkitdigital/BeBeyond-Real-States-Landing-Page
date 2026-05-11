@@ -38,7 +38,7 @@ export const ModernAmenities = () => {
         {/* Circular/Radial Layout */}
         <div className="relative">
           {/* Center Circle */}
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, scale: 0 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
@@ -50,7 +50,7 @@ export const ModernAmenities = () => {
               <p className="text-white font-bold text-xl">Luxury</p>
               <p className="text-white/80 text-sm">Lifestyle</p>
             </div>
-          </motion.div>
+          </motion.div> */}
 
           {/* Amenity Cards in Circular Pattern */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
